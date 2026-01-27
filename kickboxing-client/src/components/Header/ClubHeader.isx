@@ -1,0 +1,23 @@
+import './ClubHeader.css';
+
+const descriptors = ['Intense', 'Disciplined', 'Powerful', 'Fun', 'Essential', 'Dynamic'];
+
+function genRandomInt(max) {
+    return Math.floor(Math.random() * (max + 1));
+}
+
+export default function ClubHeader() {
+    const description = descriptors[genRandomInt(5)];
+
+    return (
+        <header className="club-header">
+            <div className="overlay">
+                <h1>KICKBOXING CLUB</h1>
+                <p>
+                    {description} training for everyone. 
+                    Master the art, build the body.
+                </p>
+            </div>
+        </header>
+    );
+}

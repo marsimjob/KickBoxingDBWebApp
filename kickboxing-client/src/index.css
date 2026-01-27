@@ -1,0 +1,26 @@
+:root {
+    --color-main: #ffffff; /* White */
+    --color-secondary: #ff6600; /* Orange - Kickboxing energy */
+    --color-accent: #28a745; /* Green - Success/Active */
+    --color-text: #333333; /* Dark Grey */
+    --color-bg-grey: #f4f4f4;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--color-main);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+/* Utilities */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
