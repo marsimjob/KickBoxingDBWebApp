@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KickBoxingClub.API", "KickBoxingClub.API.csproj", "{40855C97-A705-4000-BEA5-9F6BDFFF3A04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{40855C97-A705-4000-BEA5-9F6BDFFF3A04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40855C97-A705-4000-BEA5-9F6BDFFF3A04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40855C97-A705-4000-BEA5-9F6BDFFF3A04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40855C97-A705-4000-BEA5-9F6BDFFF3A04}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3E20C5C2-4C42-49EE-AC7F-6C68A6506DA0}
+	EndGlobalSection
+EndGlobal

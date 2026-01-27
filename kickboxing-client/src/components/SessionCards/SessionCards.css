@@ -1,0 +1,35 @@
+﻿.session-card {
+    list-style: none;
+    background-color: var(--color-bg-grey);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.2s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+    .session-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--color-secondary);
+    }
+
+    .session-card h3 {
+        color: var(--color-secondary);
+        margin-bottom: 10px;
+    }
+
+.time-badge {
+    background-color: var(--color-accent);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.focus {
+    margin: 15px 0;
+    font-style: italic;
+    color: #555;
+}
